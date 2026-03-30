@@ -1,0 +1,22 @@
+{
+  "name": "auto-clicker",
+  "version": "1.0.0",
+  "description": "Auto Clicker Desktop App",
+  "author": "User",
+  "main": "public/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.autoclicker.app",
+    "productName": "Auto Clicker",
+    "directories": { "output": "dist" },
+    "files": ["public/**/*", "package.json"],
+    "win": { "target": "portable", "sign": false }
+  }
+}
